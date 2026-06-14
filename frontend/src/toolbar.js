@@ -31,7 +31,7 @@ const Toolbar = () => {
   return (
     <aside className="toolbar">
       <div className="toolbar-header">
-        <h2 className="toolbar-title">\u26A1 Pipeline Nodes</h2>
+        <h2 className="toolbar-title">{'\u26A1'} Pipeline Nodes</h2>
         <p className="toolbar-subtitle">Drag nodes to the canvas</p>
       </div>
       <div className="toolbar-categories">
